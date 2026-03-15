@@ -1,0 +1,30 @@
+#: locale=pt
+
+## Tour
+
+### Description
+
+### Title
+tour.name = Cardapio de pizza
+
+## Skin
+
+### Tooltip
+IconButton_138AC8EB_1C81_A718_41B9_C0E861AF42F4.toolTip = Fullscreen
+IconButton_138AC8EB_1C81_A718_41B9_C0E861AF42F4_mobile.toolTip = Fullscreen
+
+## Media
+
+### Title
+panorama_E2538B45_EE50_EBCB_41A5_F60257EC9ED5.label = 3 QUEIJOS
+panorama_E274132D_EE70_9B5B_41E1_5717548E079F.label = CAMARÃO
+panorama_E274E10A_EE70_F759_41B4_172C9DD02493.label = CALABRESA
+panorama_E2754A75_EE70_95CB_41DB_8DD5E8D679DF.label = BANANA COM CANELA
+panorama_E27BFBEB_EE70_AADF_41DE_C9AFD3CAF09A.label = PALMITO
+panorama_E3525483_EE70_BD4F_41B1_B4866E87F2B1.label = CHOCOLATE
+panorama_E55E026F_EE5F_95D7_41CD_2873DEB255BC.label = 4  QUEIJOS
+
+## Action
+
+### URL
+LinkBehaviour_C230BD33_EE51_EF48_41D8_A386652A3FEE.source = https://www.ifood.com.br/delivery/sao-luis-ma/pizzaria-zio-fornello-turu/7cf9839b-6e6a-43c2-a783-8392f48b9ace?utm_medium=share
